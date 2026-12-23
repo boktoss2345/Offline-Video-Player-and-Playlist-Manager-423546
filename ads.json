@@ -22,53 +22,13 @@
   },
   "ads": [
     {
-      "id": "ad_image_01",
-      "enabled": true,
-      "elements": [
-        {
-          "type": "image",
-          "enabled": true,
-          "src": "https://boktoss2345.github.io/Media-Video-Creator-Montage-Editor-7878/assets/image45465.png",
-          "widthPercent": 94,
-          "maxWidthDp": 760,
-          "contentScale": "fit",
-          "cornerRadiusDp": 20,
-          "clickable": true,
-          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0DC5QZLH7"
-        },
-        {
-          "type": "button",
-          "enabled": true,
-          "text": "DOWNLOAD\nAvatar World Pazu",
-          "widthPercent": 82,
-          "maxWidthDp": 420,
-          "marginDp": 12,
-          "backgroundColor": "#FFD400",
-          "textColor": "#000000",
-          "textSizeSp": 18,
-          "cornerRadiusDp": 16,
-          "gravity": "center",
-          "clickable": true,
-          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0DC5QZLH7"
-        },
-        {
-          "type": "countdown",
-          "enabled": true,
-          "seconds": 20,
-          "style": "circle",
-          "position": "topRight",
-          "autoCloseAtZero": true
-        }
-      ]
-    },
-    {
-      "id": "ad_video_02",
+      "id": "ad_video_274",
       "enabled": true,
       "elements": [
         {
           "type": "video",
           "enabled": true,
-          "src": "https://boktoss2345.github.io/Media-Video-Creator-Montage-Editor-7878/assets/video1565fs.mp4",
+          "src": "https://boktoss2345.github.io/Offline-Video-Player-and-Playlist-Manager-423546/assets/video274.mp4",
           "autoplay": true,
           "loop": true,
           "muted": true,
@@ -106,13 +66,13 @@
       ]
     },
     {
-      "id": "ad_image_03",
+      "id": "ad_video_280",
       "enabled": true,
       "elements": [
         {
           "type": "video",
           "enabled": true,
-          "src": "https://boktoss2345.github.io/Media-Video-Creator-Montage-Editor-7878/assets/video584585.mp4",
+          "src": "https://boktoss2345.github.io/Offline-Video-Player-and-Playlist-Manager-423546/assets/video280.mp4",
           "autoplay": true,
           "loop": true,
           "muted": true,

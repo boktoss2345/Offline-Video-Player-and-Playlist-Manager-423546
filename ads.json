@@ -10,8 +10,10 @@
     "autoCloseAtZero": true
   },
   "behavior": {
-    "selectionMode": "random",
-    "refreshConfigBeforeShow": true
+    "selectionMode": "sequence",
+    "refreshConfigBeforeShow": true,
+    "pauseWhileAppInBackground": true,
+    "avoidImmediateRepeat": true
   },
   "overlay": {
     "enabled": true,
